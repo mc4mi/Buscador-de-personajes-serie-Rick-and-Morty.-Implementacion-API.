@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #ffffff;
+  padding: 20px;
+  
+}
+
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+ }
+
+    header p {
+    font-size: 1.8em;
+    color: #ffffff;
+    border-radius: 15px;       /* redondeado */
+    padding: 10px 20px;        /* espacio interno */
+        display: inline-block;     /* ajusta el borde al texto */
+        color: white;              /* color de letra */
+        background-color: #a100a7; /* opcional: fondo */
+    }
+
+
+#search-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+#search-section h2 {
+font-size: 2.0em;
+  margin-bottom: 10px;
+  color: #ffffff;
+   font-size: 1.8em;
+    color: #ffffff;
+    border-radius: 10px;       /* redondeado */
+    padding: 10px 20px;        /* espacio interno */
+    display: inline-block;     /* ajusta el borde al texto */
+    color: white;              /* color de letra */
+    background-color: #6ad820; /* opcional: fondo */
+
+}
+
+#search-input {
+  padding: 10px;
+  width: 260px;
+  border: 1px solid #e7e7e7;
+  border-radius: 5px;
+}
+
+#search-button  , #prev-button, #next-button {
+  padding: 10px 15px;
+  margin-top: 10px;
+  background-color: #9900ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#search-button:hover, #prev-button:hover, #next-button:hover {
+  background-color: #c36aff;
+}
+
+/* Galería de personajes */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Tarjeta de personaje */
+.character-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 200px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.character-card:hover {
+  transform: scale(1.03);
+}
+
+.character-card img {
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid #eee;
+}
+
+.character-card h3 {
+  padding: 10px;
+  font-size: 1.1em;
+  color: #2c3e50;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 0.9em;
+  color: #95a5a6;
+}

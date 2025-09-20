@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galería de personajes | Rick and Morty</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="icon" type="image/png" href="img/logo.png">
+
+</head>
+<body style="background-image: url('img/fondo.jpg'); background-size: cover; background-position: center; margin:0; padding:0;">
+
+
+  <header>
+    <h1><img src="img/logo.png" alt="Rick and Morty Logo" style="height:260px; vertical-align:middle; margin-right:10px;"></h1>
+    <p>Explora los personajes del universo interdimensional</p>
+  </header>
+
+  <section id="search-section" class="search">
+    <h2>Buscar personaje</h2>
+    <div class="search-bar">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Escribe el nombre de un personaje..."
+        aria-label="Buscar personaje por nombre"
+      />
+      <button id="search-button" aria-label="Buscar">Buscar</button>
+    </div>
+  </section>
+
+  <main>
+    <section id="character-gallery" class="gallery" aria-live="polite"></section>
+
+    <section id="character-detail"></section>
+
+    <div id="pagination" style="text-align:center; margin-top:20px;">
+      <button id="prev-button">Anterior</button>
+      <button id="next-button">Siguiente</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>Ejercicio con API</p>
+     <p>&copy; 2025 Maria Camila Rodríguez Martínez. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
